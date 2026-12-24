@@ -53,7 +53,6 @@ The endpoint accepts an array of individual-investor records. Institutional/enti
       "hasBackupWithholding": false,
       "exemptPayeeCode": null,
 
-      "isSubscriptionAdvisorOrERA": false,
       "qualifiedStatus": "QUALIFIED_PURCHASER",
 
       "passportNumber": "P12345678"
@@ -201,7 +200,6 @@ Used for tax + subscription document delivery. Often identical to `residentialAd
 
 | Field | Required | Type | Notes |
 | ----- | -------- | ---- | ----- |
-| `isSubscriptionAdvisorOrERA` | yes | boolean | Whether the investor is registered as a Subscription Adviser or Exempt Reporting Adviser. Note the `ERA` acronym is uppercase on the wire. |
 | `qualifiedStatus` | yes (nullable) | enum \| null | See [Qualified status](#qualified-status) below. |
 
 ### Identification

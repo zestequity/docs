@@ -1,13 +1,17 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Zest equity public api API",
-    "version": "0.1.0"
+    "title": "Zest Equity Public API",
+    "version": "1.0.2"
   },
   "servers": [
     {
+      "url": "https://public-api.zestequity.com",
+      "description": "Production"
+    },
+    {
       "url": "https://sandbox-api.zestequity.com",
-      "description": "Staging"
+      "description": "Sandbox"
     }
   ],
   "paths": {
